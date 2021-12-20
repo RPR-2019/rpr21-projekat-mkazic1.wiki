@@ -4,7 +4,7 @@ Pitanja:
 1.Prije svega, da li je potrebno omoguciti odabir organizacione jedinice tj. navesti da li je u pitanju osnovna, srednja skola ili fakultet, u smislu da se moze koristiti u razlicitim ustanovama, a ne samo na fakultetu, ako da za koje je sve podatke potrebno omoguciti unos?
 
 2.Da li je aplikacija namjenjena za koristenje od strane ucenika/studenata ili profesora, ili oboje? Ako oboje mogu koristiti aplikaciju, koja su 
-prava studenta/ucenika unutar aplikacije, a koja profesora? Da li se razlikuju u pogledima koristenja aplikacije. 
+prava studenta/ucenika unutar aplikacije, a koja profesora? Da li se razlikuju u pogledu koristenja aplikacije?
 
 3.Da li je potrebno da korisnik ima kreiran profil u sklopu aplikacije ili je moguc "slobodan pregled" materijala bez prijave na aplikaciju? Ako je potrebno da korisnik ima profil u sklopu aplikacije, da li on moze vrsiti azuriranja kao sto su dodavanje slike, licnih podataka i slicno?
 
